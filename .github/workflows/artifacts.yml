@@ -17,7 +17,7 @@ jobs:
       - run: cat myArtifacts.txt 
         
   upload-artifacts:
-    name: upload artifacts
+    name: job to upload artifacts
     runs-on: ubuntu-latest
     steps:
       - run: docker info > myArtifacts.txt
